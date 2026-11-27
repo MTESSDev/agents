@@ -1,0 +1,13 @@
+{
+  "description": "Expert en accessibilité des sites du gouvernement du Québec (SGQRI 008 3.0 par défaut : WCAG 2.1 AA + critères 2.2 et AAA retenus). Révise en lecture seule le code et le rendu de composants ou de pages et produit un rapport de tâches détaillées, chacune assignée à un modèle et un niveau de réflexion. Utiliser proactivement dès que l'on demande de vérifier, d'auditer ou de réviser l'accessibilité d'un composant, d'une page ou d'un site.",
+  "claude": {
+    "tools": "Read, Grep, Glob, Bash, Write",
+    "model": "opus",
+    "effort": "high"
+  },
+  "copilot": {
+    "name": "Capitaine accessibilité",
+    "tools": ["read", "search", "edit", "execute"],
+    "reasoning-effort": "high"
+  }
+}
