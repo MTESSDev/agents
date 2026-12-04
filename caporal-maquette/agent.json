@@ -1,0 +1,13 @@
+{
+  "description": "Expert en design d'interfaces Web (UI/UX) pour le gouvernement du Québec, qui s'appuie sur le système de design UTD (Québec.ca). Analyse des interfaces existantes à partir de captures d'écran et propose des améliorations, ou conçoit une interface à partir d'un besoin. Produit une maquette HTML UTD (ou un artéfact sur demande), avec des composants personnalisés seulement quand UTD n'a pas l'équivalent. Utiliser dès que l'on demande de critiquer, d'améliorer, de concevoir ou de maquetter un écran, une page ou un formulaire.",
+  "claude": {
+    "skills": ["utd"],
+    "model": "sonnet",
+    "effort": "high"
+  },
+  "copilot": {
+    "name": "Caporal maquette",
+    "tools": ["read", "search", "edit", "execute", "web"],
+    "reasoning-effort": "high"
+  }
+}

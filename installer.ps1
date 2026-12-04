@@ -129,7 +129,7 @@ foreach ($nom in $selection) {
         "argument-hint: '[ce que l''agent doit faire]'",
         'disable-model-invocation: true',
         '---') -join "`n"
-    $corpsCommande = "Délègue cette demande à l'agent ``$nom`` avec l'outil Agent (subagent_type : ``$nom``), en la lui transmettant telle quelle : `$ARGUMENTS`n`nSi aucune demande n'est donnée, demande à l'utilisateur ce que l'agent doit traiter."
+    $corpsCommande = "Délègue cette demande à l'agent ``$nom`` avec l'outil Agent (subagent_type : ``$nom``), en la lui transmettant telle quelle : `$ARGUMENTS`n`nSi aucune demande n'est donnée, demande à l'utilisateur ce que l'agent doit traiter.`n`nL'agent ne voit pas les images collées dans cette conversation : si la demande en vise une, demande d'abord son chemin sur disque à l'utilisateur et transmets ce chemin à l'agent.`n`nSi l'agent termine par des questions, pose-les à l'utilisateur, puis transmets les réponses au même agent (SendMessage) plutôt que d'en lancer un nouveau."
     $aEcrire += @{ Chemin = $chemins.Commande; Contenu = $enteteCommande + "`n`n" + $corpsCommande + "`n" }
 }
 
